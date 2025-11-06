@@ -34,7 +34,7 @@ import InteresesComponente from './components/InteresesComponente.vue'
   </main>  
   <footer>
   <a href="stop">Inicio</a>
-  <p> © 2025 Nicolás Giglio - Portafolio WEB</p>
+  <p> © 2025 Nicolas Giglio - Portafolio WEB</p>
 </footer>
 </template>
 

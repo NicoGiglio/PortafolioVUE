@@ -1,33 +1,48 @@
 <script setup>
+import HTML_CSS from '/src/components/icons/html-css.svg';
+import js from '/src/components/icons/js.svg';
+import java from '/src/components/icons/java.svg';
+import python from '/src/components/icons/python.svg';
+import sql from '/src/components/icons/sql.svg';
+import cypress from '/src/components/icons/cypress.svg';
+import playwright from '/src/components/icons/playwright.svg';
+import selenium from '/src/components/icons/selenium.svg';
+import git from '/src/components/icons/git.svg';
+import vsc from '/src/components/icons/visual.svg';
+import mysql from '/src/components/icons/mysql.svg';
+import mongodb from '/src/components/icons/mongo.svg';
+import arg from '/src/components/icons/arg.svg';
+import eeuu from '/src/components/icons/eeuu.svg';
 import { ref } from 'vue';
+
 const habilidades = ref([
     {id:1, nombre:'Lenguajes de Programación', habilidades:[
-            {id:1, categoria: 'Lenguajes de Programación', nombre: 'HTML/CSS', nivel: 'Intermedio', icono: '/src/components/icons/html-css.svg'},
-            {id:2, categoria: 'Lenguajes de Programación', nombre: 'JavaScript', nivel: 'Intermedio', icono: '/src/components/icons/js.svg'},
-            {id:3, categoria: 'Lenguajes de Programación', nombre: 'Java', nivel: 'Básico', icono: '/src/components/icons/java.svg'},
-            {id:4, categoria: 'Lenguajes de Programación', nombre: 'Python', nivel: 'Intermedio', icono: '/src/components/icons/python.svg'},
-            {id:5, categoria: 'Lenguajes de Programación', nombre: 'SQL', nivel: 'Intermedio', icono: '/src/components/icons/sql.svg'},
+            {id:1, categoria: 'Lenguajes de Programación', nombre: 'HTML/CSS', nivel: 'Intermedio', icono: HTML_CSS},
+            {id:2, categoria: 'Lenguajes de Programación', nombre: 'JavaScript', nivel: 'Intermedio', icono: js},
+            {id:3, categoria: 'Lenguajes de Programación', nombre: 'Java', nivel: 'Básico', icono: java},
+            {id:4, categoria: 'Lenguajes de Programación', nombre: 'Python', nivel: 'Intermedio', icono: python},
+            {id:5, categoria: 'Lenguajes de Programación', nombre: 'SQL', nivel: 'Intermedio', icono: sql},
         ]
     }, 
     {id:2, nombre:'Frameworks y Librerías', habilidades:[
-            {id:1, nombre: 'Cypress', nivel: 'Intermedio', icono: '/src/components/icons/cypress.svg'},
-            {id:2, nombre: 'Playwright', nivel: 'Intermedio', icono: '/src/components/icons/playwright.svg'},
-            {id:3, nombre: 'Selenium', nivel: 'Básico', icono: '/src/components/icons/selenium.svg'},
+            {id:1, nombre: 'Cypress', nivel: 'Intermedio', icono: cypress},
+            {id:2, nombre: 'Playwright', nivel: 'Intermedio', icono: playwright},
+            {id:3, nombre: 'Selenium', nivel: 'Básico', icono: selenium},
         ]
     },
     {id:3, nombre:'Herramientas de Software', habilidades:[
-            {id:1, nombre: 'Git', nivel: 'Intermedio', icono: '/src/components/icons/git.svg'},
-            {id:2, nombre: 'VS Code', nivel: 'Intermedio', icono: '/src/components/icons/visual.svg'},
+            {id:1, nombre: 'Git', nivel: 'Intermedio', icono: git},
+            {id:2, nombre: 'VS Code', nivel: 'Intermedio', icono: vsc},
         ]
     },
     {id:4, nombre:'Bases de Datos', habilidades:[
-            {id:1, nombre: 'MySQL', nivel: 'Intermedio', icono: '/src/components/icons/mysql.svg'},
-            {id:2, nombre: 'MongoDB', nivel: 'Básico', icono: '/src/components/icons/mongo.svg'},
+            {id:1, nombre: 'MySQL', nivel: 'Intermedio', icono: mysql},
+            {id:2, nombre: 'MongoDB', nivel: 'Básico', icono: mongodb},
         ]
     },
     {id:5, nombre:'Idiomas', habilidades:[
-            {id:1, nombre: 'Español', nivel: 'Nativo', icono: '/src/components/icons/arg.svg'},
-            {id:2, nombre: 'Inglés', nivel: 'Avanzado', icono: '/src/components/icons/eeuu.svg'},
+            {id:1, nombre: 'Español', nivel: 'Nativo', icono: arg},
+            {id:2, nombre: 'Inglés', nivel: 'Avanzado', icono: eeuu},
         ]
     },
 ]);

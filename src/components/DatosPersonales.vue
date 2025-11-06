@@ -1,4 +1,9 @@
 <script setup>
+import linkedin from '/src/assets/linkedin_icon.svg';
+import instagram from '/src/assets/instagram_icon.svg';
+import github from '/src/assets/github_icon.svg';
+import cvitae from '/src/assets/curriculum.svg';
+
 const title = 'Nicolas Giglio';
 const descripcion = 'QA Analyst';
 const residencia = 'San Rafael, Mendoza, Argentina';
@@ -7,10 +12,10 @@ const presentacion = [
     'Mi nombre es Nicolás y soy un QA Analyst especializado en Manual Testing para aplicaciones Web y Mobile.'
 ];
 const redesSociales = [
-    { id: 1, name: 'Linkedin', src: '/src/assets/linkedin_icon.svg', url: 'https://www.linkedin.com/in/santiagonicolasgiglio'},
-    { id: 2, name: 'Instagram', src:'/src/assets/instagram_icon.svg', url: 'https://www.instagram.com/nicogiglio.1'},
-    { id: 3, name: 'GitHub', src: '/src/assets/github_icon.svg', url:'https://www.github.com/NicoGiglio'},
-    { id: 4, name: 'Curriculum', src: 'src/assets/cv_resume_icon.svg', url:''}
+    { id: 1, name: 'Linkedin', src: linkedin, url: 'https://www.linkedin.com/in/santiagonicolasgiglio'},
+    { id: 2, name: 'Instagram', src: instagram, url: 'https://www.instagram.com/nicogiglio.1'},
+    { id: 3, name: 'GitHub', src: github, url:'https://www.github.com/NicoGiglio'},
+    { id: 4, name: 'Curriculum', src: cvitae, url:''}
 ];
 const telefono = '+54 9 2634-589061';
 </script>

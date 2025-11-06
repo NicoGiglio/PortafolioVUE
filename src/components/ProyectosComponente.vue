@@ -1,9 +1,12 @@
 <script setup>
+import todonotes from '/src/assets/app_todonotes.png';
+import winenotes from '/src/assets/app_winenotes.png';
+import salesdashboard from '/src/assets/app_salesdashboard.png';
 import { ref } from 'vue';
 const proyectos = ref([
-    {id: 1, nombre: 'ToDo Notes', descripcion: 'Aplicación simple de notas y recordatorios personales.', imagen: '/src/assets/app_todonotes.png', enlace: 'https://nicogiglio.github.io/todonotes/',github:'https://github.com/NicoGiglio/todonotes'},
-    {id: 2, nombre: 'Wine Tasting', descripcion: 'Aplicación simple para registro de notas de cata de vinos.', imagen: '/src/assets/app_winenotes.png', enlace: 'https://nicogiglio.github.io/winenotes/',github:'https://github.com/NicoGiglio/winenotes'},
-    {id: 3, nombre: 'Sales Dashboard', descripcion: 'Dashboard interactivo simple de simulación de ventas.', imagen: '/src/assets/app_salesdashboard.png', enlace: 'https://nicogiglio.github.io/salesdashboard/',github:'https://github.com/NicoGiglio/salesdashboard'}
+    {id: 1, nombre: 'ToDo Notes', descripcion: 'Aplicación simple de notas y recordatorios personales.', imagen: todonotes, enlace: 'https://nicogiglio.github.io/todonotes/',github:'https://github.com/NicoGiglio/todonotes'},
+    {id: 2, nombre: 'Wine Tasting', descripcion: 'Aplicación simple para registro de notas de cata de vinos.', imagen: winenotes, enlace: 'https://nicogiglio.github.io/winenotes/',github:'https://github.com/NicoGiglio/winenotes'},
+    {id: 3, nombre: 'Sales Dashboard', descripcion: 'Dashboard interactivo simple de simulación de ventas.', imagen: salesdashboard, enlace: 'https://nicogiglio.github.io/salesdashboard/',github:'https://github.com/NicoGiglio/salesdashboard'}
 ]);
 </script>
 
@@ -33,9 +36,12 @@ const proyectos = ref([
         gap: 20px; /* Espacio entre los elementos */
         padding: 20px; /* Espacio interno alrededor de los elementos */
         justify-content: center;/* Centra los elementos horizontalmente */
-        background:linear-gradient(-45deg, #0d3456, #03346E, #31648b, #6091ce); /* Gradiente de fondo */
+        /* Fallback sólido para navegadores sin gradiente o por accesibilidad */
+        background-color: #1C2934;
+        /* Efecto Gradiente, se modifican los colores para integrarlo mejor con el estilo general del portafolio */
+        background: linear-gradient(-45deg, #1C2934 0%, #063A5C 35%, #2F7AA0 70%, #6091CE 100%);
         background-size: 400% 400%; /* Tamaño del fondo para la animación */
-        animation: gradient 15s ease infinite; /* Animación del gradiente de 15 segundos con repetición infinita*/        
+        animation: gradient 7s ease infinite; /* Animación del gradiente de 15 segundos con repetición infinita*/        
     }
     /* Define una animmación llamada 'gradient' poara cambiar la posicion del fondo */
     @keyframes gradient {
