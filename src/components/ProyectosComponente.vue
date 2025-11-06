@@ -41,7 +41,7 @@ const proyectos = ref([
         /* Efecto Gradiente, se modifican los colores para integrarlo mejor con el estilo general del portafolio */
         background: linear-gradient(-45deg, #1C2934 0%, #063A5C 35%, #2F7AA0 70%, #6091CE 100%);
         background-size: 400% 400%; /* Tamaño del fondo para la animación */
-        animation: gradient 7s ease infinite; /* Animación del gradiente de 15 segundos con repetición infinita*/        
+        animation: gradient 9s ease infinite; /* Animación del gradiente de 15 segundos con repetición infinita*/        
     }
     /* Define una animmación llamada 'gradient' poara cambiar la posicion del fondo */
     @keyframes gradient {
@@ -66,17 +66,19 @@ const proyectos = ref([
         /* Establece la dirección de los elementos en columna */
         flex-direction: column;
         /* Aplica un borde de 2px sólido y color gris claro (#ddd) alrededor del proyecto */
-        border: 2px solid #ddd;
+        border: 2px solid #000000;
         /* Aplica un borde redondeado de 8px a las esquinas del contenedor del proyecto */
         border-radius: 8px;
         /* Oculta cualquier contenido que se desborde del contenedor */
         overflow: hidden;    
         /* Establece un color de fondo claro para el proyecto */
-        background-color: #f9f9f9;
+        background-color: #5badd6;
         /* Define el ancho máximo del proyecto en 222px */
         max-width: 222px;
         /* Hace que el contenedor se ajuste flexiblemente ocupando al menos 300px de ancho */
-        flex: 1 1 300px;     
+        flex: 1 1 300px;
+        /* Asegura un espaciado consistente entre elementos hijos */
+        gap: 12px;     
     }
 
     /* Estilo para las imágenes dentro del contenedor 'proyecto' */
@@ -104,8 +106,10 @@ const proyectos = ref([
         margin: 10px 0;
         /* Define el tamaño de la fuente a 1em (igual al tamaño de fuente base) */
         font-size: 1em;
-        /* Aplica un color gris (#666) al texto */
-        color: #666;
+        /* Aplica un color gris más oscuro para mejor legibilidad */
+        color: #3a3a3a;
+        /* Asegura que el texto esté centrado */
+        text-align: center;
     }
 
     /* La clase 'proyecto-links' organiza los enlaces y botones del proyecto */
